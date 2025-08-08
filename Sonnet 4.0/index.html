@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pac-Man Retro</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Tela de Início -->
+    <div id="startScreen" class="screen">
+      <div class="container">
+        <h1 class="game-title">PAC-MAN RETRO</h1>
+        <div class="instructions">
+          <h2>CONTROLES:</h2>
+          <div class="controls">
+            <div><span class="key">A</span> - Mover Esquerda</div>
+            <div><span class="key">S</span> - Mover Direita</div>
+            <div><span class="key">P</span> - Mover Cima</div>
+            <div><span class="key">L</span> - Mover Baixo</div>
+            <div><span class="key">SPACE</span> - Pausar/Despausar</div>
+            <div><span class="key">ENTER</span> - Novo Jogo</div>
+          </div>
+          <div class="start-message">
+            Pressione <span class="key">ENTER</span> para começar!
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tela do Jogo -->
+    <div id="gameScreen" class="screen hidden">
+      <div class="game-header">
+        <div class="score">PONTOS: <span id="scoreValue">0</span></div>
+        <div class="lives">VIDAS: <span id="livesValue">3</span></div>
+        <div id="pauseIndicator" class="pause-indicator hidden">PAUSADO</div>
+      </div>
+      <div class="game-container">
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+      </div>
+    </div>
+
+    <!-- Tela de Game Over -->
+    <div id="gameOverScreen" class="screen hidden">
+      <div class="container">
+        <h1 class="game-over-title">GAME OVER</h1>
+        <div class="final-score">
+          Pontuação Final: <span id="finalScore">0</span>
+        </div>
+        <div class="restart-message">
+          Pressione <span class="key">ENTER</span> para jogar novamente!
+        </div>
+      </div>
+    </div>
+
+    <!-- Tela de Vitória -->
+    <div id="victoryScreen" class="screen hidden">
+      <div class="container">
+        <h1 class="victory-title">VITÓRIA!</h1>
+        <div class="final-score">
+          Pontuação Final: <span id="victoryScore">0</span>
+        </div>
+        <div class="restart-message">
+          Pressione <span class="key">ENTER</span> para jogar novamente!
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pac-Man</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="game-container">
+      <canvas id="gameCanvas"></canvas>
+      <div id="score-panel">
+        <span id="score">Pontos: 0</span>
+        <span id="lives">Vidas: 3</span>
+      </div>
+      <div id="instructions" class="overlay">
+        <h1>Pac-Man</h1>
+        <h2>Instruções</h2>
+        <ul>
+          <li>A - Mover para esquerda</li>
+          <li>S - Mover para direita</li>
+          <li>P - Mover para cima</li>
+          <li>L - Mover para baixo</li>
+          <li>Espaço - Pausar/Despausar</li>
+          <li>Enter - Novo jogo</li>
+        </ul>
+        <p>Pressione ENTER para começar!</p>
+      </div>
+      <div id="pause-screen" class="overlay hidden">
+        <h2>PAUSE</h2>
+        <p>Pressione ESPAÇO para continuar</p>
+      </div>
+      <div id="game-over" class="overlay hidden">
+        <h2>GAME OVER</h2>
+        <p>Pressione ENTER para jogar novamente</p>
+      </div>
+      <div id="victory" class="overlay hidden">
+        <h2>VITÓRIA!</h2>
+        <p>Pressione ENTER para jogar novamente</p>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

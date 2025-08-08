@@ -1,0 +1,40 @@
+/* Estilo retro para o jogo */
+body {
+  margin: 0;
+  font-family: "Courier New", Courier, monospace;
+  background-color: black;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+#game-container {
+  text-align: center;
+}
+
+#gameCanvas {
+  display: block;
+  background-color: #000;
+  border: 5px solid #fff;
+  margin: 0 auto;
+}
+
+#instructions {
+  margin-top: 20px;
+}
+
+h1 {
+  font-size: 2em;
+  color: yellow;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  margin: 5px 0;
+}

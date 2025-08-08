@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pac-Man Retro (HTML5 Canvas)</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="hud">
+        <div class="hud-left">
+          <span class="label">Pontuação:</span>
+          <span id="score">0</span>
+        </div>
+        <div class="hud-center">
+          <span class="game-title">Pac‑Man Retro</span>
+        </div>
+        <div class="hud-right">
+          <span class="label">Vidas:</span>
+          <span id="lives">3</span>
+        </div>
+      </header>
+
+      <main class="stage-wrap">
+        <canvas
+          id="game"
+          width="448"
+          height="496"
+          aria-label="Jogo Pac-Man"
+          role="img"
+        ></canvas>
+        <div
+          id="overlay"
+          class="overlay"
+          aria-live="polite"
+          aria-atomic="true"
+        ></div>
+        <div id="panel" class="panel">
+          <h1>Pac‑Man Retro</h1>
+          <p>Controles:</p>
+          <ul>
+            <li>A → esquerda</li>
+            <li>S → direita</li>
+            <li>P → cima</li>
+            <li>L → baixo</li>
+            <li>Barra de espaço → pausar/retomar</li>
+            <li>Enter → novo jogo</li>
+          </ul>
+          <p>
+            Como jogar: coma todos os pontinhos para vencer, evite os fantasmas.
+            Pegue os power‑pellets para deixar os fantasmas vulneráveis por
+            alguns segundos.
+          </p>
+          <p class="hint">Pressione Enter para começar</p>
+        </div>
+      </main>
+
+      <footer class="footer">Feito com HTML5 Canvas • Sem bibliotecas</footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

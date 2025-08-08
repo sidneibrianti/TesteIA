@@ -1,0 +1,145 @@
+/* Retro Pac-Man - styles.css */
+:root {
+  --bg: #0b0d16;
+  --panel: #111427;
+  --panel-2: #0e1022;
+  --text: #e6ecff;
+  --accent: #ffd22e; /* pacman yellow */
+  --wall: #2244e4;
+  --pellet: #f1f5ff;
+  --ghost-red: #ff4b4b;
+  --ghost-pink: #ff7fbf;
+  --ghost-cyan: #44e1ff;
+  --ghost-orange: #ffb347;
+  --vulnerable: #2ee6ff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(ellipse at top, #0e1230 0%, var(--bg) 60%);
+  color: var(--text);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono",
+    monospace;
+  display: grid;
+  place-items: center;
+}
+
+#app {
+  width: min(95vw, 980px);
+}
+
+.hud {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 8px;
+  align-items: center;
+  padding: 12px 8px;
+  color: var(--text);
+}
+.hud .label {
+  opacity: 0.8;
+  margin-right: 6px;
+}
+.hud .game-title {
+  letter-spacing: 1px;
+  font-weight: 700;
+  text-shadow: 0 0 10px rgba(255, 210, 46, 0.4);
+}
+.hud-left {
+  justify-self: start;
+}
+.hud-right {
+  justify-self: end;
+}
+
+.stage-wrap {
+  position: relative;
+  display: grid;
+  place-items: center;
+  padding: 12px;
+  background: linear-gradient(180deg, var(--panel), var(--panel-2));
+  border: 2px solid #1f2450;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45),
+    inset 0 0 0 2px rgba(255, 255, 255, 0.03);
+}
+
+#game {
+  width: min(88vw, 640px);
+  height: auto;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  display: block;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: var(--accent);
+  text-shadow: 0 0 10px rgba(255, 210, 46, 0.5);
+  pointer-events: none;
+}
+.overlay.hidden {
+  display: none;
+}
+
+.panel {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  padding: 16px;
+  background: rgba(10, 13, 30, 0.88);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 8px;
+}
+.panel h1 {
+  margin-top: 0;
+  color: var(--accent);
+}
+.panel ul {
+  text-align: left;
+  margin: 12px auto;
+  width: fit-content;
+}
+.panel .hint {
+  opacity: 0.85;
+  margin-top: 10px;
+}
+.panel.hidden {
+  display: none;
+}
+
+.footer {
+  text-align: center;
+  opacity: 0.6;
+  font-size: 12px;
+  padding: 8px 0 14px;
+}
+
+/* HUD blink for pause */
+.blink {
+  animation: blink 1s steps(2, jump-none) infinite;
+}
+@keyframes blink {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0.2;
+  }
+}

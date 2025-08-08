@@ -1,0 +1,92 @@
+/* Estilos gerais e reset */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #000;
+  color: #fff;
+  font-family: "Courier New", Courier, monospace;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  overflow: hidden;
+}
+
+#game-container {
+  border: 2px solid #fff;
+  box-shadow: 0 0 20px #fff;
+  position: relative;
+}
+
+canvas {
+  background-color: #111;
+  display: block; /* Remove espaço extra abaixo do canvas */
+}
+
+/* Interface do Usuário (Pontos e Vidas) */
+#ui {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 20px;
+  background-color: #1a1a1a;
+  border-bottom: 2px solid #fff;
+  font-size: 1.2em;
+  text-transform: uppercase;
+}
+
+.score-container,
+.lives-container {
+  color: #f0f0f0;
+}
+
+#score,
+#lives {
+  color: #ffff00;
+  font-weight: bold;
+}
+
+/* Telas de Overlay (Início, Pausa, Game Over, Vitória) */
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.overlay-content {
+  padding: 20px;
+  border: 2px solid #fff;
+  background-color: #000;
+}
+
+.overlay-content h1 {
+  color: #ffff00;
+  margin-top: 0;
+}
+
+.overlay-content h2 {
+  color: #00ff00;
+}
+
+.overlay-content ul {
+  list-style: none;
+  padding: 0;
+  text-align: left;
+  display: inline-block;
+  margin: 20px 0;
+}
+
+.overlay-content ul li {
+  margin-bottom: 10px;
+}
+
+.overlay-content p {
+  font-size: 1.1em;
+  color: #f0f0f0;
+}

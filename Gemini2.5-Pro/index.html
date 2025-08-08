@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Retro Pac-Man</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="game-container">
+      <div id="ui">
+        <div class="score-container">
+          <span>PONTOS:</span>
+          <span id="score">0</span>
+        </div>
+        <div class="lives-container">
+          <span>VIDAS:</span>
+          <span id="lives">3</span>
+        </div>
+      </div>
+      <canvas id="gameCanvas"></canvas>
+      <div id="start-screen" class="overlay">
+        <div class="overlay-content">
+          <h1>Retro Pac-Man</h1>
+          <h2>Controles</h2>
+          <ul>
+            <li><b>P</b> ou <b>Seta para Cima</b>: Mover para Cima</li>
+            <li><b>L</b> ou <b>Seta para Baixo</b>: Mover para Baixo</li>
+            <li><b>A</b> ou <b>Seta para Esquerda</b>: Mover para Esquerda</li>
+            <li><b>S</b> ou <b>Seta para Direita</b>: Mover para Direita</li>
+            <li><b>Espaço</b>: Pausar / Continuar</li>
+            <li><b>Enter</b>: Iniciar / Novo Jogo</li>
+          </ul>
+          <p>Pressione <b>Enter</b> para começar</p>
+        </div>
+      </div>
+      <div id="pause-screen" class="overlay" style="display: none">
+        <div class="overlay-content">
+          <h1>PAUSA</h1>
+        </div>
+      </div>
+      <div id="game-over-screen" class="overlay" style="display: none">
+        <div class="overlay-content">
+          <h1>GAME OVER</h1>
+          <p>Pressione <b>Enter</b> para jogar novamente</p>
+        </div>
+      </div>
+      <div id="victory-screen" class="overlay" style="display: none">
+        <div class="overlay-content">
+          <h1>VITÓRIA!</h1>
+          <p>Você limpou o labirinto!</p>
+          <p>Pressione <b>Enter</b> para jogar novamente</p>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
